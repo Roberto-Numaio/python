@@ -1,3 +1,5 @@
+#Crie um programa que Leia os comprimentos de três segmentos de reta e determine se podem formar um triângulo.
+
 print('-=-'*20)
 print('Escreva o comprimento/segmentos de 3 rectas diferentes para ver se forma um triangulo ou nao')
 print('-=-'*20)

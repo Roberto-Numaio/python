@@ -1,3 +1,5 @@
+#Crie um programa que Leia o valor de uma casa, o salário do comprador e a quantidade de anos para pagar. Calcule a prestação mensal e verifique se o empréstimo pode ser aprovado, considerando o limite de comprometimento salarial.
+
 casa = float(input('Qual e o valor da casa? '))
 salario = int(input('Qual e o seu salario? '))
 anos = float(input('Em quantos anos voce vai pagar? '))

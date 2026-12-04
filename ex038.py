@@ -1,3 +1,5 @@
+#Crie um programa que Leia dois números inteiros e informe se o primeiro é maior, o segundo é maior ou se ambos são iguais.
+
 n1 = int(input('Digite um numero: '))
 n2 = int(input('Digite outro: '))
 

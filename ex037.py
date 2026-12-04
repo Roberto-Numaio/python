@@ -1,3 +1,5 @@
+#crie um programa que Leia um número inteiro e permita ao utilizador escolher se pretende convertê-lo para binário, octal ou hexadecimal.
+
 num = int(input('Digite um numero inteiro: '))
 print('''Escolha uma das bases de conversao: 
 [ 1 ] Converter para BINARIO

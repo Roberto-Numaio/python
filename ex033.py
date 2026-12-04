@@ -1,3 +1,5 @@
+#Crie um programa que Leia três números e apresente qual é o maior e qual é o menor.
+
 a = int(input('Digite o primiro valor: '))
 b = int(input('Digite o segundo valor: '))
 c = int(input('Digite o terceiro valor: '))

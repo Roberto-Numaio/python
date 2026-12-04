@@ -1,3 +1,5 @@
+#Crie um programa que Leia o ano de nascimento de uma pessoa e informe se está na idade de se alistar, se já passou do prazo ou se ainda falta tempo.
+
 from datetime import date 
 print('-=-'*20)
 print('PROGRAMA DE ALISTAMENTO MILITAR NACIONAL')
