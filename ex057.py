@@ -1,3 +1,5 @@
+#Crie um programa que Leia o sexo de uma pessoa e continue a solicitar a informação até que seja introduzido um valor válido.
+
 genero = input("Qual e seu genero [M/F]: ")
 
 while genero not in "MmFf":

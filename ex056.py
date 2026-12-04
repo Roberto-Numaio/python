@@ -1,3 +1,5 @@
+#Crie um programa que Leia o nome, a idade e o sexo de várias pessoas. Apresente a média de idade, o nome do homem mais velho e a quantidade de mulheres com menos de 20 anos.
+
 print('-=-'*10)
 print('Analise de dados (sexo, idade e nome)')
 print('-=-'*10)

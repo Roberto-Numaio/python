@@ -1,3 +1,5 @@
+#Crie um programa que Leia um número inteiro e determine se é primo, apresentando também quantas divisões exatas foram encontradas.
+
 print('-=-'*10)
 print('Primo ou nao')
 print('-=-'*10)

@@ -1,3 +1,5 @@
+#Crie um programa que Leia o ano de nascimento de sete pessoas e informe quantas já atingiram a maioridade e quantas ainda são menores.
+
 from datetime import date
 actual = date.today().year
 print('-=-'*10)

@@ -1,3 +1,5 @@
+#crie um programa que Leia uma frase e verifique se ela pode ser lida da mesma forma de trás para a frente, desconsiderando espaços.
+
 print('-=-'*10)
 print('Palindromos')
 print('-=-'*10)

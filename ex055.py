@@ -1,3 +1,5 @@
+#crie um programa que Leia o peso de cinco pessoas e apresente o maior e o menor peso registados.
+
 print('-=-'*10)
 print('Maior e menor pesos lidos')
 print('-=-'*10)

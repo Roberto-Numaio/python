@@ -1,3 +1,5 @@
+#Crie um programa que Leia um número inteiro e calcule o seu fatorial utilizando uma estrutura de repetição.
+
 from time import sleep
 print('-=-'*10)
 print('Calculadora de fatorial')

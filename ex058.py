@@ -1,3 +1,5 @@
+#Crie um programa que seja baseado no jogo de advinha e Melhore o jogo de adivinhação, fazendo o computador escolher um número entre 0 e 10 e permitindo tentativas até o utilizador acertar. No final, apresente a quantidade de tentativas.
+
 from random import randint
 from time import sleep 
 print('-=-' * 10)

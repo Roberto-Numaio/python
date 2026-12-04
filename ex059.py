@@ -1,3 +1,5 @@
+#crie um programa que Leia dois números e apresente um menu com opções para somar, multiplicar, identificar o maior, introduzir novos números ou sair.
+
 n1 = int(input('Digite um numero: '))
 n2 = int(input("digite outro: "))
 

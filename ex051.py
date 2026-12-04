@@ -1,3 +1,5 @@
+#Crie um programa que Leia o primeiro termo e a razão de uma progressão aritmética e apresente os seus dez primeiros termos.
+
 print('-=-'*10)
 print('10 TERMOS DE UMA PA')
 print('-=-'*10)
