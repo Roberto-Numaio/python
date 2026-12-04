@@ -1,0 +1,1 @@
+#crie um programa que Crie uma matriz 3×3 e apresente a soma de todos os valores pares, a soma dos valores da terceira coluna e o maior valor da segunda linha.

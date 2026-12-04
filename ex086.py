@@ -1,0 +1,1 @@
+#Crie um programa que Crie uma matriz de dimensão 3×3, preenchendo-a com valores introduzidos pelo utilizador. Apresente os valores organizados em formato de matriz.

@@ -1,3 +1,5 @@
+#crie um programa que Leia o nome e o peso de várias pessoas, armazenando os dados numa lista composta. Apresente a quantidade de pessoas registadas, o maior e o menor peso e as pessoas correspondentes.
+
 temp = []
 princ = []
 maior = menor = 0

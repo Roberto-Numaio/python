@@ -1,0 +1,1 @@
+#Crie um programa que Leia o nome e a média de um aluno, armazenando os dados num dicionário. Acrescente uma situação de aprovação ou reprovação de acordo com a média e apresente as informações.

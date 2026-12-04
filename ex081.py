@@ -1,3 +1,5 @@
+#Crie um programa que Leia vários números e armazene-os numa lista. Apresente a quantidade de números introduzidos, a lista em ordem decrescente e informe se o número 5 está presente.
+
 lista = list()
 while True:
     n = int(input('Digite um valor: '))

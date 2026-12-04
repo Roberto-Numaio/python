@@ -1,3 +1,5 @@
+#Crie um programa que Leia vários números e armazene-os numa lista principal. Separe-os em duas listas: uma com os pares e outra com os ímpares.
+
 num = [[], []]
 valor = 0
 

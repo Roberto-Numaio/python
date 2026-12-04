@@ -1,0 +1,1 @@
+#Crie um programa que gere uma quantidade determinada de jogos da Mega-Sena, com seis números aleatórios em cada jogo.

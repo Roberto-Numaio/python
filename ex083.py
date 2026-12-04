@@ -1,3 +1,5 @@
+#Crie um programa que Leia uma expressão matemática que contenha parênteses e determine se a expressão está corretamente aberta e fechada.
+
 expr = str(input('Digite uma expressao: '))
 pilha = []
 for simb in expr:

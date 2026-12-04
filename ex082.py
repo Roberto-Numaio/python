@@ -1,3 +1,5 @@
+#Crie um programa que Leia vários números e armazene-os numa lista principal. Depois, crie duas listas adicionais: uma com os números pares e outra com os ímpares.
+
 lista = list()
 impares = list()
 pares = list()
