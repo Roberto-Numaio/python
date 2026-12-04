@@ -1,3 +1,8 @@
+'''Crie um programa que leia um numero de 0 a 9999 e mostre na tela cada um dos digitos separados.
+Ex: Digite um numero: 1234
+unidade: 4, Dezena: 3, Centena: 2, Milhar: 1
+'''
+
 """num = input('Digite um numero: ')
 n = str(num)
 print('Analisando o numero {}'.format(num))

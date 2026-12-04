@@ -1,3 +1,5 @@
+#O professor do desafio anterior que sortear a ordem de apresentacao de trabalhos dos alunos. Crie um programa que leia o nome de quatro alunos e mostre a ordem sorteada
+
 from random import shuffle
 a1 = input('Nome do primeiro aluno: ')
 a2 = input('Nome do segundo aluno: ')

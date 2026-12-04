@@ -1,3 +1,5 @@
+#Crie um programa que faça o computador escolher um número inteiro entre 0 e 5 e permita que o utilizador tente adivinhar. Informe se acertou ou perdeu.
+
 from random import randint
 from time import sleep #importa um temporizador que espera ate esse tempo acabar para seguir para a proxima accao
 pc = randint(0, 5)

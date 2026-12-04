@@ -1,3 +1,5 @@
+#Crie um programa que leia a velocidade de um veículo. Se ultrapassar 80 km/h, informe que foi multado e calcule o valor da multa.
+
 velocidade = int(input("Qual e a velocidade do carro em analise: "))
 multa = 7 * (velocidade - 80)
 if velocidade > 80:
