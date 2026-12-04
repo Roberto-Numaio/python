@@ -1,3 +1,5 @@
+#Crie um programa que Crie um jogo de Pedra, Papel e Tesoura entre o computador e o utilizador, apresentando o vencedor.
+
 from random import randint
 from time import sleep
 itens = ('PEDRA', 'PAPEL', 'TESOURA')

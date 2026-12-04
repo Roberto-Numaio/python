@@ -1,3 +1,5 @@
+#Crie um program que Leia o ano de nascimento de um atleta e classifique-o numa categoria de acordo com a sua idade.
+
 from datetime import date
 actual = date.today().year
 nasc = int(input('Seu ano de nascimento: '))

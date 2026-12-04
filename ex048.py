@@ -1,3 +1,5 @@
+#Crie um programa que Percorra os números de 1 a 500, identifique os ímpares divisíveis por três e apresente a soma de todos eles.
+
 print('-=-'*10)
 print('Soma de todos os numeros impares multiplos de 3 entre 1 e 500')
 print('-=-'*10)

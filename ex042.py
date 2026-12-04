@@ -1,3 +1,5 @@
+#Crie um programa que Leia três segmentos de reta, verifique se formam um triângulo e, caso formem, identifique se é equilátero, isósceles ou escaleno.
+
 r1 = float(input('Digite o primeiro segmento: '))
 r2 = float(input('Digite o segundo segmento: '))
 r3 = float(input('Digite o terceiro segmento: '))

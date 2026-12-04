@@ -1,3 +1,5 @@
+#Crie um programa que Leia seis números inteiros e calcule a soma apenas daqueles que forem pares.
+
 print('-=-'*10)
 print('Soma de numeros pares')
 print('-=-'*10)

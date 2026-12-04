@@ -1,3 +1,5 @@
+#Crie um programa que Leia o preço de um produto e permita escolher uma forma de pagamento. Calcule o valor final considerando as condições de pagamento apresentadas no desafio.
+
 print('='*10, end='')
 print(' LOJA NUMAIO ', end='')
 print('='*10)

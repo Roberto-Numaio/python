@@ -1,3 +1,5 @@
+#Crie um programa que Leia o peso e a altura de uma pessoa, calcule o IMC e apresente a sua classificação.
+
 print('-=-'*20)
 print('Calculo de IMC')
 print('-=-'*20)
