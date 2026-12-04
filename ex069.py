@@ -1,3 +1,5 @@
+#crie um programa que Leia a idade e o sexo de várias pessoas. Pergunte se deseja continuar e, no final, apresente as estatísticas solicitadas sobre o grupo.
+
 print('-=-'*10)
 print('Analise de dados v.2.0')
 print('-=-'*10)

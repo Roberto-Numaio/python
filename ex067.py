@@ -1,3 +1,5 @@
+#Crie um programa que Leia um número inteiro e apresente a sua tabuada. Termine o programa quando for introduzido um número negativo.
+
 print('-=-'*10)
 print('Tabuada infinita')
 print('-=-'*10)

@@ -1,3 +1,5 @@
+#Crie um programa que Leia o primeiro termo e a razão de uma progressão aritmética e apresente a quantidade de termos solicitada pelo utilizador, permitindo aumentar essa quantidade durante a execução.
+
 print('-=-'*10)
 print('Progressao aritmetica v.3.0')
 print('-=-'*10)

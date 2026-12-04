@@ -1,3 +1,5 @@
+#Crie um programa que Leia o nome e o preço de vários produtos. Apresente o total gasto, a quantidade de produtos que custam mais de R$ 1.000 e o produto mais barato.
+
 print('-=-'*20)
 print('LOJA SUPER BARATÃO')
 print('-=-'*20)

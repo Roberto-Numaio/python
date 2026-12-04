@@ -1,3 +1,5 @@
+#Crie um programa que Leia quantos termos da sequência de Fibonacci devem ser apresentados e mostre a sequência correspondente.
+
 print('-=-'*10)
 print('Sequencia de Fibonacci')
 print('-=-'*10)

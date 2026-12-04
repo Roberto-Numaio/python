@@ -1,3 +1,5 @@
+#Crie um jogo de par ou ímpar entre o utilizador e o computador. Continue enquanto o utilizador vencer e apresente o total de vitórias consecutivas.
+
 from random import randint
 print('-=-'*10)
 print('Jogo do Par ou Impar')

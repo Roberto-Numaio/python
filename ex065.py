@@ -1,3 +1,5 @@
+#Crie um programa que Leia vários números e, no final, apresente o maior e o menor valor introduzido, perguntando ao utilizador se deseja continuar.
+
 print('-=-'*20)
 print('Analise de dados (maior, menor e media dos valores fornecidos)')
 print('-=-'*20)
