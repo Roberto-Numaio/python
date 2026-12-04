@@ -1,0 +1,1 @@
+#Crie uma função que receba a largura e o comprimento de um terreno e calcule a sua área.

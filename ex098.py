@@ -1,0 +1,1 @@
+#Crie uma função que realize contagens em três situações: de 1 até 10, de 10 até 0 e uma contagem personalizada com início, fim e intervalo definidos pelo utilizador.

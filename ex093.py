@@ -1,0 +1,1 @@
+#Crie um programa que Leia o nome de um jogador, a quantidade de partidas disputadas e a quantidade de golos em cada partida. Armazene os dados e apresente as estatísticas do jogador.

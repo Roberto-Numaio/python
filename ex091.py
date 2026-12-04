@@ -1,0 +1,1 @@
+#Crie um programa que Simule o lançamento de dados por quatro jogadores, armazenando os resultados. Apresente os resultados organizados e classificados por ordem de pontuação.

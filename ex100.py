@@ -1,0 +1,1 @@
+#Crie uma lista chamada numeros e duas funções: sorteia(), que sorteia cinco números e os coloca na lista, e somaPar(), que apresenta a soma de todos os números pares sorteados.

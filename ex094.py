@@ -1,0 +1,1 @@
+#Crie um programa que Cadastre várias pessoas com nome e idade, armazenando os dados em dicionários dentro de uma lista. Apresente a quantidade de pessoas e a média de idade do grupo, entre outras informações solicitadas.

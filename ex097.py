@@ -1,0 +1,1 @@
+#Crie uma função que receba uma mensagem e apresente-a formatada, com uma linha decorativa adaptada ao tamanho do texto.

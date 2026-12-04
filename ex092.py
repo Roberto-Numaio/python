@@ -1,0 +1,1 @@
+#Crie um program que Leia o nome, o ano de nascimento e a carteira de trabalho de uma pessoa. Caso possua carteira assinada, registe também o ano de contratação e o salário, apresentando os dados e a idade de aposentadoria prevista.
