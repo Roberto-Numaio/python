@@ -1,3 +1,5 @@
+#Crie um programa que leia as duas notas de um aluno. Calcule emostre a sua media
+
 n1 = float(input("Write your 1st score: "))
 n2 = float(input("Write your 2nd score: "))
 

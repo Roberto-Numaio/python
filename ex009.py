@@ -1,3 +1,5 @@
+#Crie um programa que leia um numero inteiro qualquer e mostre na tela a sua tabuada
+
 n = int(input("Choose a number: "))
 
 print("{} x {:2} = {}".format(n, 1, n*1))
