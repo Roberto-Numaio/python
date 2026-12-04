@@ -1,3 +1,5 @@
+#Crie um programa que Leia cinco números e armazene-os numa lista. Apresente o maior e o menor valor, indicando também as respetivas posições.
+
 lista = []
 cont = 0
 

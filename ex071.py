@@ -1,3 +1,5 @@
+#Crie um programa que Simule um levantamento bancário, lendo o valor que o utilizador deseja levantar e calculando a quantidade de notas de cada valor necessária para entregar o dinheiro.
+
 print('-=-'*30)
 print('{:^30}'.format('Banco CEV'))
 print('-=-'*30)

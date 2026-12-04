@@ -1,3 +1,5 @@
+#Crie uma tupla com os nomes dos principais times de futebol. Crie um programa que apresente os cinco primeiros, os quatro últimos, a lista em ordem alfabética e a posição de um determinado time.
+
 equipa = (
     'Flamengo',
     'Palmeiras',

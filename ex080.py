@@ -1,3 +1,5 @@
+#Crie um programa que Leia cinco números e insira-os numa lista mantendo a ordem crescente, sem permitir valores repetidos.
+
 lista = []
 for l in range(0, 5):
     n = int(input('Digite um numero: '))

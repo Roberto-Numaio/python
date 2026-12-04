@@ -1,3 +1,5 @@
+#Crie um programa que Leia quatro números e armazene-os numa tupla. Apresente quantas vezes aparece o número 9, a posição da primeira ocorrência do número 3 e quantos números pares existem.
+
 numeros = (
     int(input('Digite um numero: ')),
     int(input('Digite um numero: ')),

@@ -1,3 +1,5 @@
+#crie um programa que Leia vários números e armazene-os numa lista, sem adicionar valores que já existam. No final, apresente os números introduzidos.
+
 listanum = list()
 
 while True:

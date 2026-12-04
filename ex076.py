@@ -1,3 +1,5 @@
+#Crie uma tupla que contenha produtos e respetivos preços. Crie um programa que apresente uma listagem organizada com os produtos e os seus preços.
+
 produtos = (
     'Arroz', 50.00,
     'Leite', 30.00,

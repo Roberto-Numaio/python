@@ -1,3 +1,5 @@
+#Crie uma tupla com várias palavras. Crie um programa que apresente cada palavra e as vogais que existem dentro dela.
+
 palavras = ('casa', 'computador', 'escola', 'python', 'livro', 'janela', 'flor', 'cadeira', 'programacao', 'estudante')
 
 print('-=-'*20)
